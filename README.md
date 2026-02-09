@@ -1,4 +1,6 @@
-## Hi there 👋
+# About me
+
+In progress...
 
 <!--
 **byte-id/byte-id** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
